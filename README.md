@@ -8,7 +8,7 @@
 
 ### ☾ About me
 
-IT technician by day, creative chaos by night.
+IT technician by day, creative soul by night.
 
 I'm an artist with a technical mind, endlessly curious
 about how things work and what I can create.
@@ -19,9 +19,10 @@ about how things work and what I can create.
 - Web development & design
 - Automation
 - LittlePeaUniverse — my own digital universe
+- Building something for myself
 
 ---
 
 <p align="center">
-  Stay curious. Create things. Embrace the chaos.
+ Too many ideas, not enough lifetimes.
 </p>
