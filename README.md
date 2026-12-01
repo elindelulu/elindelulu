@@ -1,3 +1,5 @@
+<p align= "center" > 
+<img src="banner.png" widht=100%" alt="My little universe">
 <h1 align="center">✧ Welcome to my little universe ✧</h1>
 
 <p align="center">
