@@ -1,30 +1,30 @@
-<p align= "center" > 
-<img src="banner.png" widht=100%" alt="My little universe">
-<h1 align="center">✧ Welcome to my little universe ✧</h1>
+<div align="center">
 
-<p align="center">
-  Somewhere between art, code and existential curiosity.
-</p>
+<img src="banner.png" width="100%" alt="My little universe">
 
----
+<h1>✧ Welcome to my little universe ✧</h1>
 
-### ☾ About me
+<i>Somewhere between art, code and existential curiosity.</i>
+
+<hr>
+
+<h3>☾ About me</h3>
 
 IT technician by day, creative soul by night.
 
 I'm an artist with a technical mind, endlessly curious
 about how things work and what I can create.
 
-### ✧ Currently exploring
+<h3>✧ Currently exploring</h3>
 
-- HTML, CSS & JavaScript
-- Web development & design
-- Automation
-- LittlePeaUniverse — my own digital universe
-- Building something for myself
+HTML, CSS & JavaScript<br>
+Web development & design<br>
+Automation<br>
+LittlePeaUniverse — my own digital universe<br>
+Building something for myself
 
----
+<hr>
 
-<p align="center">
- Too many ideas, not enough lifetimes.
-</p>
+<i>Too many ideas, not enough lifetimes.</i>
+
+</div>
