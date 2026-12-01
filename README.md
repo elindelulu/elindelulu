@@ -1,16 +1,27 @@
-## Hi there 👋
+<h1 align="center">✧ Welcome to my little universe ✧</h1>
 
-<!--
-**elindelulu/elindelulu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Somewhere between art, code and existential curiosity.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ☾ About me
+
+IT technician by day, creative chaos by night.
+
+I'm an artist with a technical mind, endlessly curious
+about how things work and what I can create.
+
+### ✧ Currently exploring
+
+- HTML, CSS & JavaScript
+- Web development & design
+- Automation
+- LittlePeaUniverse — my own digital universe
+
+---
+
+<p align="center">
+  Stay curious. Create things. Embrace the chaos.
+</p>
